@@ -43,7 +43,7 @@ variable "app_port" {
 variable "allowed_ips" {
   description = "List of CIDR blocks allowed to access ALB"
   type        = list(string)
-  default     = ["0.0.0.0/0", "35.157.26.135/32", "63.176.8.218/32"] # secureweb.com IP's
+  default     = ["188.255.144.4/32", "35.157.26.135/32", "63.176.8.218/32"] # secureweb.com IP's
 }
 
 variable "db_port" {
